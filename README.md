@@ -25,19 +25,19 @@ Then open http://localhost:8080. All local asset paths are relative, so CSS, Jav
 The hero visual is a generated, photorealistic concept image. The hero and renewed fleet-card visuals are generated, photorealistic concept images; confirm them against the actual vehicles before presenting them as documentary fleet photos. Main-route fares and seat counts are intentionally omitted because they were not provided. The published refund thresholds are included with a note about unclear time brackets in the source policy.
 
 
-The homepage hero uses a full-viewport cinematic background image (`assets/vw-hero-wide.webp`) with responsive dark overlays. Open `index.html` directly or deploy the folder as a static site.
+The homepage hero uses a full-viewport cinematic background image (`vw-hero-wide.webp`) with responsive dark overlays. Open `index.html` directly or deploy the folder as a static site.
 
 
 ### Route photography
 
-- `assets/to-trans-poland.webp` — dedicated route-card image for Ukraine → Poland.
-- `assets/to-trans-moldova.webp` — dedicated route-card image for Ukraine → Moldova.
+- `to-trans-poland.webp` — dedicated route-card image for Ukraine → Poland.
+- `to-trans-moldova.webp` — dedicated route-card image for Ukraine → Moldova.
 
 Both image paths are relative to `index.html`, so the page works when opened locally and after deployment.
 
 
 ## Оновлення автопарку
 
-- `assets/vw-fleet-new.webp` — нове широкоформатне фото Volkswagen Transporter.
-- `assets/sprinter-fleet-new.webp` — нове широкоформатне фото Mercedes-Benz Sprinter.
+- `vw-fleet-new.webp` — нове широкоформатне фото Volkswagen Transporter.
+- `sprinter-fleet-new.webp` — нове широкоформатне фото Mercedes-Benz Sprinter.
 - Фото в картках автопарку оновлені в `index.html`; зображення маршрутів Польща та Молдова залишені без змін.
