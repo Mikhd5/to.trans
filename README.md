@@ -3,7 +3,7 @@
 Static, responsive Ukrainian-language website for TO TRANS.
 
 ## Brand identity
-- `logo-generated.webp` — the generated TO TRANS logo artwork, used as a raster image in the header, footer and loading screen.
+- `logo-generated-transparent.png` — the generated TO TRANS logo artwork, used as a raster image in the header, footer and loading screen.
 - `favicon-generated.png` — browser icon cropped from the same generated artwork.
 - The earlier hand-authored SVG wordmark/icon files are no longer used.
 
