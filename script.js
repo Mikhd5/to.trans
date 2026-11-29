@@ -8,12 +8,24 @@
   const form = $('#bookingForm');
   const dateInput = $('#date');
 
-  // Short branded intro; reduced-motion users skip it.
+  // Branded intro: dismiss after assets are ready, with a hard stop for slow networks.
   const loader = $('.loader');
-  if (loader && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    window.addEventListener('load', () => setTimeout(() => loader.classList.add('is-done'), 650), { once: true });
-    setTimeout(() => loader.classList.add('is-done'), 1800);
-  } else if (loader) loader.remove();
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (loader && !reduceMotion) {
+    let dismissed = false;
+    let hardStop;
+    const dismissLoader = () => {
+      if (dismissed || !loader.isConnected) return;
+      dismissed = true;
+      window.clearTimeout(hardStop);
+      loader.classList.add('is-done');
+      window.setTimeout(() => loader.remove(), 850);
+    };
+    hardStop = window.setTimeout(dismissLoader, 4200);
+    window.addEventListener('load', () => window.setTimeout(dismissLoader, 520), { once: true });
+  } else if (loader) {
+    loader.remove();
+  }
   setTimeout(() => $('.hero')?.classList.add('is-ready'), 80);
 
   const updateScroll = () => {

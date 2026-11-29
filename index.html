@@ -6,10 +6,11 @@
   <meta name="theme-color" content="#08090b">
   <meta name="description" content="TO TRANS — індивідуальні та групові трансфери з України до аеропортів Польщі й Молдови. Комфортні поїздки, VIP-обслуговування та зручне бронювання через WhatsApp.">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="TO TRANS — більше, ніж просто перевезення">
+  <meta property="og:title" content="TO TRANS — Private Transfer">
   <meta property="og:description" content="Індивідуальні, групові та VIP-трансфери з України до Польщі й Молдови.">
   <meta property="og:image" content="./vw-hero-wide.webp">
   <link rel="preload" as="image" href="./vw-hero-wide.webp" fetchpriority="high">
+  <link rel="preload" as="image" href="./logo.svg" type="image/svg+xml">
   <title>TO TRANS — міжнародні трансфери та VIP-перевезення</title>
   <link rel="icon" type="image/svg+xml" href="./favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -19,17 +20,30 @@
 </head>
 <body>
   <div class="loader" aria-hidden="true">
-    <div class="loader__brand"><span>TO</span><b>TRANS</b></div>
-    <div class="loader__track"><i></i></div>
+    <div class="loader__glow loader__glow--left"></div>
+    <div class="loader__glow loader__glow--right"></div>
+    <svg class="loader__route" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <path class="loader__route-line loader__route-line--back" d="M-90 690 C 180 560, 310 820, 570 650 S 980 430, 1530 600"/>
+      <path class="loader__route-line loader__route-line--front" d="M-90 710 C 180 580, 310 840, 570 670 S 980 450, 1530 620"/>
+      <circle class="loader__route-point" cx="570" cy="650" r="5"/>
+      <circle class="loader__route-point loader__route-point--second" cx="1040" cy="505" r="5"/>
+    </svg>
+    <div class="loader__content">
+      <span class="loader__eyebrow"><i></i> INTERNATIONAL PRIVATE TRANSFER</span>
+      <img class="loader__logo" src="./logo.svg" alt="TO TRANS — Private Transfer" width="520" height="114">
+      <div class="loader__message"><span class="loader__pulse"></span> ГОТУЄМО ВАШУ ПОДОРОЖ</div>
+      <div class="loader__progress" role="presentation"><span></span></div>
+      <div class="loader__destinations"><span>УКРАЇНА</span><i></i><span>ПОЛЬЩА</span><b>·</b><span>МОЛДОВА</span><b>·</b><span>ЄВРОПА</span></div>
+    </div>
+    <div class="loader__corner loader__corner--left">TO TRANS <span>EST. PRIVATE TRANSFER</span></div>
+    <div class="loader__corner loader__corner--right">01 <span>/</span> ROUTE READY</div>
   </div>
   <div class="scroll-progress" aria-hidden="true"><span></span></div>
 
   <header class="header" id="top">
     <div class="container header__inner">
       <a class="brand" href="#top" aria-label="TO TRANS — на головну">
-        <span class="brand__mark">TO<span class="brand__slash">/</span></span>
-        <span class="brand__word">TRANS</span>
-        <span class="brand__sub">PRIVATE TRANSFER</span>
+        <img class="brand__logo" src="./logo.svg" alt="TO TRANS Private Transfer" width="220" height="48">
       </a>
       <nav class="nav" aria-label="Головна навігація">
         <a href="#services">Послуги</a>
@@ -233,7 +247,7 @@
 
   <footer class="footer">
     <div class="container footer__main">
-      <a class="brand brand--footer" href="#top" aria-label="TO TRANS на початок сторінки"><span class="brand__mark">TO<span class="brand__slash">/</span></span><span class="brand__word">TRANS</span><span class="brand__sub">PRIVATE TRANSFER</span></a>
+      <a class="brand brand--footer" href="#top" aria-label="TO TRANS на початок сторінки"><img class="brand__logo" src="./logo.svg" alt="TO TRANS Private Transfer" width="220" height="48"></a>
       <div class="footer__statement">БІЛЬШЕ, НІЖ<br><em>ПРОСТО ПЕРЕВЕЗЕННЯ.</em></div>
       <div class="footer__contact"><span>ЗАБРОНЮВАТИ АБО УТОЧНИТИ ДЕТАЛІ</span><a href="tel:+380681819199">+380 68 181 91 99</a><a href="https://wa.me/380681819199" target="_blank" rel="noopener">WhatsApp ↗</a><a href="https://www.instagram.com/to.trans/" target="_blank" rel="noopener">Instagram ↗</a></div>
     </div>

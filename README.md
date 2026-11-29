@@ -1,43 +1,39 @@
-# TO TRANS — premium transfer website
+# TO TRANS — Premium Transfer
 
-Static, responsive Ukrainian-language website for TO TRANS.
+Static, responsive Ukrainian-language website with a branded visual identity and a cinematic loading intro.
 
 ## Run locally
 
-You can open `index.html` directly in a browser (double-click) or run a local server:
+Open `index.html` directly in a browser, or run:
 
 ```bash
 python -m http.server 8080
 ```
 
-Then open http://localhost:8080. All local asset paths are relative, so CSS, JavaScript and images work both from `file://` and from a web server.
+Then visit http://localhost:8080.
 
-## Features
+## Brand assets
+
+- `logo.svg` — primary vector logo for the dark website header, footer and loader.
+- `logo-dark.svg` — dark-text version for light backgrounds.
+- `logo-mark.svg` — standalone van-and-road mark.
+- `favicon.svg` — compact browser icon.
+
+## Loading screen
+
+The full-screen loader is built with HTML/CSS/SVG animations (not a static screenshot). It uses the same logo, a moving route trace, a red light pulse and a swept progress beam. It closes after the page load event and has a 4.2-second hard timeout so it cannot trap visitors on slow connections. Users with reduced-motion preferences skip the loader.
+
+## Existing website features
 
 - Responsive single-page layout with mobile navigation.
-- Custom branded intro loader, scroll progress, reveal-on-scroll, subtle hero parallax and hover motion.
-- Sections: hero, about, services, routes, vehicle gallery, WhatsApp booking, travel conditions, FAQ, contacts.
-- Booking form validates the required fields and opens WhatsApp with a pre-filled message to +380 68 181 91 99. The customer confirms sending the message inside WhatsApp.
-- No backend or database is required for the WhatsApp flow.
+- Full-viewport cinematic hero, scroll progress, reveal-on-scroll and subtle pointer motion.
+- Services, routes, fleet, booking, travel conditions, FAQ and contact sections.
+- Booking form validates required fields and opens WhatsApp with a pre-filled message to +380 68 181 91 99. The customer confirms sending the message in WhatsApp.
+- All images and local assets are in the repository root and use relative paths. The package matches the current flat structure of `Mikhd5/to.trans`.
 
 ## Content notes
 
-The hero visual is a generated, photorealistic concept image. The hero and renewed fleet-card visuals are generated, photorealistic concept images; confirm them against the actual vehicles before presenting them as documentary fleet photos. Main-route fares and seat counts are intentionally omitted because they were not provided. The published refund thresholds are included with a note about unclear time brackets in the source policy.
+Generated vehicle imagery is a visual concept and should be confirmed against the actual fleet before being presented as documentary photography. Main-route fares and confirmed seat counts are omitted because the business has not supplied them. The source refund policy includes an ambiguity in the time brackets; the current site keeps a note about that clarification.
 
 
-The homepage hero uses a full-viewport cinematic background image (`vw-hero-wide.webp`) with responsive dark overlays. Open `index.html` directly or deploy the folder as a static site.
-
-
-### Route photography
-
-- `to-trans-poland.webp` — dedicated route-card image for Ukraine → Poland.
-- `to-trans-moldova.webp` — dedicated route-card image for Ukraine → Moldova.
-
-Both image paths are relative to `index.html`, so the page works when opened locally and after deployment.
-
-
-## Оновлення автопарку
-
-- `vw-fleet-new.webp` — нове широкоформатне фото Volkswagen Transporter.
-- `sprinter-fleet-new.webp` — нове широкоформатне фото Mercedes-Benz Sprinter.
-- Фото в картках автопарку оновлені в `index.html`; зображення маршрутів Польща та Молдова залишені без змін.
+`loading-screen-concept.jpg` is a visual direction preview only. The actual website loader is the responsive, animated HTML/CSS/SVG component and does not display a fake static percentage.
